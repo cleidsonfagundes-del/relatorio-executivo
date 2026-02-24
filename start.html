@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>📊 Relatório Executivo - Índice</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: linear-gradient(135deg, #1e40af 0%, #0ea5e9 100%);
+            min-height: 100vh;
+            padding: 30px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .container {
+            max-width: 900px;
+            width: 100%;
+        }
+        
+        .header {
+            background: white;
+            padding: 40px;
+            border-radius: 20px 20px 0 0;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+        
+        .header h1 {
+            font-size: 42px;
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            color: #6b7280;
+            font-size: 18px;
+        }
+        
+        .status {
+            background: #10b981;
+            color: white;
+            padding: 15px;
+            text-align: center;
+            font-weight: bold;
+            font-size: 18px;
+        }
+        
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 0;
+            background: white;
+        }
+        
+        .card {
+            background: white;
+            padding: 30px;
+            border: 1px solid #e5e7eb;
+            transition: all 0.3s ease;
+            text-decoration: none;
+            display: block;
+        }
+        
+        .card:hover {
+            background: #f9fafb;
+            transform: scale(1.02);
+            z-index: 10;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        }
+        
+        .card-icon {
+            font-size: 48px;
+            margin-bottom: 15px;
+        }
+        
+        .card-title {
+            font-size: 20px;
+            font-weight: bold;
+            color: #1e40af;
+            margin-bottom: 10px;
+        }
+        
+        .card-desc {
+            color: #6b7280;
+            font-size: 14px;
+            line-height: 1.5;
+        }
+        
+        .footer {
+            background: white;
+            padding: 30px;
+            border-radius: 0 0 20px 20px;
+            text-align: center;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            color: #6b7280;
+        }
+        
+        .badge {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 11px;
+            font-weight: bold;
+            margin-left: 8px;
+            text-transform: uppercase;
+        }
+        
+        .badge-hot {
+            background: #ef4444;
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+        
+        @media (max-width: 768px) {
+            .grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Relatório Executivo</h1>
+            <p>Diagnóstico Comercial & Plano de Ação Estratégico</p>
+        </div>
+        
+        <div class="status">
+            ✅ PROJETO 100% COMPLETO E PRONTO PARA USO
+        </div>
+        
+        <div class="grid">
+            <a href="index.html" class="card">
+                <div class="card-icon">📊</div>
+                <div class="card-title">Relatório Completo <span class="badge">PRINCIPAL</span></div>
+                <div class="card-desc">Dashboard interativo com 8 KPIs, 5 gráficos Chart.js e análise completa de 8 seções</div>
+            </a>
+            
+            <a href="deploy-rapido.html" class="card">
+                <div class="card-icon">🚀</div>
+                <div class="card-title">Deploy Rápido <span class="badge badge-hot">COMECE AQUI</span></div>
+                <div class="card-desc">Guia visual para colocar seu relatório online em 30 segundos - 3 minutos</div>
+            </a>
+            
+            <a href="teste-visual.html" class="card">
+                <div class="card-icon">🎨</div>
+                <div class="card-title">Teste Visual</div>
+                <div class="card-desc">Verificação de que todos os arquivos foram criados corretamente</div>
+            </a>
+            
+            <a href="README.md" class="card">
+                <div class="card-icon">📖</div>
+                <div class="card-title">Documentação</div>
+                <div class="card-desc">Documentação técnica completa com todas as funcionalidades e recursos</div>
+            </a>
+            
+            <a href="COMECE-AQUI.md" class="card">
+                <div class="card-icon">📌</div>
+                <div class="card-title">Comece Aqui</div>
+                <div class="card-desc">Guia final com resumo de tudo e próximos passos recomendados</div>
+            </a>
+            
+            <a href="COMO_COLOCAR_ONLINE.md" class="card">
+                <div class="card-icon">🌐</div>
+                <div class="card-title">Como Colocar Online</div>
+                <div class="card-desc">Guia detalhado com 5 métodos diferentes de deploy (GitHub, Netlify, Vercel, etc)</div>
+            </a>
+            
+            <a href="GUIA_ATUALIZACAO.md" class="card">
+                <div class="card-icon">🔧</div>
+                <div class="card-title">Atualizar Dados</div>
+                <div class="card-desc">Tutorial passo a passo de como atualizar todos os dados do relatório</div>
+            </a>
+        </div>
+        
+        <div class="footer">
+            <p style="font-size: 16px; color: #1e40af; font-weight: bold; margin-bottom: 15px;">
+                🎯 PRÓXIMO PASSO: Abra "deploy-rapido.html" e coloque online!
+            </p>
+            <p style="margin-bottom: 10px;">
+                <strong>Framework por Cleidson Fagundes</strong>
+            </p>
+            <p style="font-size: 14px;">
+                Desenvolvido com ❤️ usando HTML5, CSS3, JavaScript e Chart.js
+            </p>
+            <p style="font-size: 12px; margin-top: 15px; color: #9ca3af;">
+                #GestãoComercial #VendasB2B #Liderança #GestãoDeVendas
+            </p>
+        </div>
+    </div>
+</body>
+</html>

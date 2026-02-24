@@ -1,0 +1,1183 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Relatório Executivo - Diagnóstico Comercial</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Cabeçalho -->
+    <header class="report-header">
+        <div class="header-content">
+            <div class="header-left">
+                <h1><i class="fas fa-chart-line"></i> Relatório Executivo</h1>
+                <p class="subtitle">Diagnóstico Comercial & Plano de Ação Estratégico</p>
+            </div>
+            <div class="header-right">
+                <div class="header-info">
+                    <span class="date"><i class="far fa-calendar"></i> Fevereiro 2026</span>
+                    <span class="score-badge">Score: <strong>1.97/5</strong></span>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Navegação -->
+    <nav class="nav-menu">
+        <button class="nav-btn active" data-section="dashboard"><i class="fas fa-tachometer-alt"></i> Dashboard</button>
+        <button class="nav-btn" data-section="diagnostico"><i class="fas fa-stethoscope"></i> Diagnóstico</button>
+        <button class="nav-btn" data-section="scorecard"><i class="fas fa-star"></i> Scorecard</button>
+        <button class="nav-btn" data-section="financeiro"><i class="fas fa-dollar-sign"></i> Impacto Financeiro</button>
+        <button class="nav-btn" data-section="acoes"><i class="fas fa-list-check"></i> Ações</button>
+        <button class="nav-btn" data-section="roadmap"><i class="fas fa-route"></i> Roadmap</button>
+        <button class="nav-btn" data-section="riscos"><i class="fas fa-exclamation-triangle"></i> Riscos</button>
+        <button class="nav-btn" data-section="conclusao"><i class="fas fa-flag-checkered"></i> Conclusão</button>
+    </nav>
+
+    <!-- Container Principal -->
+    <div class="container">
+        
+        <!-- SEÇÃO: DASHBOARD -->
+        <section id="dashboard" class="section active">
+            <div class="section-header">
+                <h2><i class="fas fa-tachometer-alt"></i> Dashboard Executivo</h2>
+                <p>Visão geral dos principais KPIs e indicadores de maturidade</p>
+            </div>
+
+            <!-- KPIs Principais -->
+            <div class="kpi-grid">
+                <div class="kpi-card kpi-danger">
+                    <div class="kpi-icon"><i class="fas fa-bullseye"></i></div>
+                    <div class="kpi-content">
+                        <h3>Meta Mensal</h3>
+                        <div class="kpi-value">R$ 500k</div>
+                        <div class="kpi-label">MRR Novo</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-warning">
+                    <div class="kpi-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="kpi-content">
+                        <h3>Realizado Médio</h3>
+                        <div class="kpi-value">R$ 360k</div>
+                        <div class="kpi-label">72% da meta</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-info">
+                    <div class="kpi-icon"><i class="fas fa-ticket-alt"></i></div>
+                    <div class="kpi-content">
+                        <h3>Ticket Médio</h3>
+                        <div class="kpi-value">R$ 7,5k</div>
+                        <div class="kpi-label">-37% vs anterior</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-danger">
+                    <div class="kpi-icon"><i class="fas fa-percentage"></i></div>
+                    <div class="kpi-content">
+                        <h3>Conversão</h3>
+                        <div class="kpi-value">21%</div>
+                        <div class="kpi-label">-25% vs anterior</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-warning">
+                    <div class="kpi-icon"><i class="fas fa-layer-group"></i></div>
+                    <div class="kpi-content">
+                        <h3>Coverage Gross</h3>
+                        <div class="kpi-value">2.0x</div>
+                        <div class="kpi-label">Necessário: 4.8x</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-danger">
+                    <div class="kpi-icon"><i class="fas fa-handshake"></i></div>
+                    <div class="kpi-content">
+                        <h3>Coverage Commit</h3>
+                        <div class="kpi-value">0.8x</div>
+                        <div class="kpi-label">Insuficiente</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-success">
+                    <div class="kpi-icon"><i class="fas fa-users"></i></div>
+                    <div class="kpi-content">
+                        <h3>Headcount AEs</h3>
+                        <div class="kpi-value">8</div>
+                        <div class="kpi-label">2 mid-market sustentáveis</div>
+                    </div>
+                </div>
+
+                <div class="kpi-card kpi-danger">
+                    <div class="kpi-icon"><i class="fas fa-star"></i></div>
+                    <div class="kpi-content">
+                        <h3>Score Maturidade</h3>
+                        <div class="kpi-value">1.97/5</div>
+                        <div class="kpi-label">Crítico</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gráficos Dashboard -->
+            <div class="chart-grid">
+                <div class="chart-card">
+                    <h3><i class="fas fa-chart-bar"></i> Evolução do Modelo</h3>
+                    <div style="height: 300px;">
+                        <canvas id="chartEvolucao"></canvas>
+                    </div>
+                </div>
+
+                <div class="chart-card">
+                    <h3><i class="fas fa-chart-pie"></i> Maturidade por Dimensão</h3>
+                    <div style="height: 300px;">
+                        <canvas id="chartMaturidade"></canvas>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Alertas Críticos -->
+            <div class="alert-section">
+                <h3><i class="fas fa-exclamation-circle"></i> Alertas Críticos</h3>
+                <div class="alert-grid">
+                    <div class="alert-box alert-danger">
+                        <i class="fas fa-times-circle"></i>
+                        <div>
+                            <strong>Coverage Insuficiente</strong>
+                            <p>Coverage atual (2x) requer conversão de 50%. Realidade é 21%. Necessário 4.8x.</p>
+                        </div>
+                    </div>
+                    <div class="alert-box alert-danger">
+                        <i class="fas fa-times-circle"></i>
+                        <div>
+                            <strong>Compressão de Eficiência</strong>
+                            <p>Ticket -37% e conversão -25% simultâneos. Necessário dobro de propostas para mesma meta.</p>
+                        </div>
+                    </div>
+                    <div class="alert-box alert-warning">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <div>
+                            <strong>Modelo Híbrido Não Segmentado</strong>
+                            <p>8 AEs operando sem separação formal mid-market/SMB. Apenas 2 sustentam ticket estratégico.</p>
+                        </div>
+                    </div>
+                    <div class="alert-box alert-warning">
+                        <i class="fas fa-exclamation-triangle"></i>
+                        <div>
+                            <strong>Remuneração Desalinhada</strong>
+                            <p>Comissão orientada a volume imediato, não a qualidade ou retenção. Incentiva fechamento SMB rápido.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: DIAGNÓSTICO -->
+        <section id="diagnostico" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-stethoscope"></i> Diagnóstico Executivo</h2>
+                <p>Análise estrutural da situação atual</p>
+            </div>
+
+            <div class="diagnosis-card">
+                <div class="diagnosis-header">
+                    <i class="fas fa-chart-line"></i>
+                    <h3>Síntese do Problema</h3>
+                </div>
+                <div class="diagnosis-content">
+                    <div class="highlight-box highlight-danger">
+                        <h4><i class="fas fa-exclamation-triangle"></i> Frase-Síntese</h4>
+                        <p class="big-text">"Você expandiu volume sem engenharia de eficiência."</p>
+                    </div>
+
+                    <div class="diagnosis-text">
+                        <p>O crescimento do time não foi acompanhado por crescimento proporcional de demanda qualificada nem por engenharia de conversão. A empresa saiu de um modelo mid-market (ticket ~R$12k MRR, conversão ~28%) para um modelo híbrido com forte dependência de SMB (ticket ~R$7,5k MRR, conversão ~21%), sem segmentação formal, sem meta por perfil e com remuneração orientada exclusivamente a volume.</p>
+
+                        <p>O resultado foi uma <strong>compressão simultânea de ticket (−37%) e eficiência (−25%)</strong>, exigindo praticamente o dobro de propostas para sustentar a mesma meta. O coverage atual (~2x gross; <1x commit) é matematicamente insuficiente frente à conversão real (~21%), que exigiria ~4,8x.</p>
+
+                        <p>A expansão de headcount foi reativa, sem cálculo de capacidade baseado em win rate, ramp-up ou qualidade de pipeline. <strong>Apenas 2 dos 8 AEs sustentam o ticket estratégico (>R$10k MRR) com margem.</strong> O restante opera majoritariamente SMB, reforçado por um modelo de comissão que premia fechamento imediato.</p>
+
+                        <div class="conclusion-box">
+                            <h4>Causa Raiz</h4>
+                            <p>A causa raiz não é esforço, nem mercado.<br>
+                            <strong>É desalinhamento estrutural entre estratégia, segmentação, remuneração e governança de pipeline.</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="diagnosis-card">
+                <div class="diagnosis-header">
+                    <i class="fas fa-user-tie"></i>
+                    <h3>Espelho do Gestor</h3>
+                </div>
+                <div class="diagnosis-content">
+                    <div class="highlight-box highlight-info">
+                        <p class="big-text">Você não perdeu controle — você tentou proteger crescimento.</p>
+                    </div>
+
+                    <div class="diagnosis-text">
+                        <p>Quando percebeu que o mid-market não sustentava 500k, abriu SMB para comprar volume. Quando o ticket caiu, contratou mais gente para compensar. Quando o pipeline oscilou, aceitou desconto para manter ritmo.</p>
+
+                        <p><strong>Você não tomou decisões erradas isoladamente.</strong><br>
+                        Mas acumulou decisões defensivas.</p>
+
+                        <p>Hoje o time opera no que fecha mais rápido, não no que constrói previsibilidade. E parte disso é cultural: você mesmo evita concentração por medo do curto prazo.</p>
+
+                        <div class="conclusion-box">
+                            <h4>Seu Desafio</h4>
+                            <p>Seu desafio não é vender mais.<br>
+                            <strong>É escolher qual máquina quer operar — e sustentar essa escolha mesmo sob pressão mensal.</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="diagnosis-card">
+                <div class="diagnosis-header">
+                    <i class="fas fa-bullhorn"></i>
+                    <h3>Elevator Pitch</h3>
+                </div>
+                <div class="diagnosis-content">
+                    <div class="elevator-pitch">
+                        <p>O resultado não acompanhou o crescimento porque a expansão foi feita sobre um <strong>modelo diluído: ticket menor, conversão pior e governança frágil</strong>. Dobrar headcount não compensa compressão de eficiência. A meta atual depende de uma máquina híbrida mal segmentada.</p>
+                        
+                        <p>A correção exige:</p>
+                        <ul>
+                            <li>Redefinir ICP</li>
+                            <li>Separar estrutura por segmento</li>
+                            <li>Ajustar remuneração</li>
+                            <li>Reconstruir previsibilidade com base em conversão real e coverage matemático</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Fluxograma Causal -->
+            <div class="diagnosis-card">
+                <div class="diagnosis-header">
+                    <i class="fas fa-project-diagram"></i>
+                    <h3>Fluxograma Causal</h3>
+                </div>
+                <div class="diagnosis-content">
+                    <div class="flowchart">
+                        <div class="flow-item">
+                            <div class="flow-box flow-start">
+                                <i class="fas fa-flag"></i>
+                                <p>Mid-market não sustenta<br>meta de 500k</p>
+                            </div>
+                            <i class="fas fa-arrow-down flow-arrow"></i>
+                        </div>
+
+                        <div class="flow-item">
+                            <div class="flow-box">
+                                <i class="fas fa-door-open"></i>
+                                <p>Abertura SMB para<br>compensar volume</p>
+                            </div>
+                            <i class="fas fa-arrow-down flow-arrow"></i>
+                        </div>
+
+                        <div class="flow-item">
+                            <div class="flow-box flow-negative">
+                                <i class="fas fa-arrow-down"></i>
+                                <p>Ticket cai -37%<br>Conversão cai -25%</p>
+                            </div>
+                            <i class="fas fa-arrow-down flow-arrow"></i>
+                        </div>
+
+                        <div class="flow-item">
+                            <div class="flow-box">
+                                <i class="fas fa-users"></i>
+                                <p>Contratação reativa<br>de mais AEs</p>
+                            </div>
+                            <i class="fas fa-arrow-down flow-arrow"></i>
+                        </div>
+
+                        <div class="flow-item">
+                            <div class="flow-box flow-negative">
+                                <i class="fas fa-money-bill-wave"></i>
+                                <p>Remuneração por volume<br>reforça SMB</p>
+                            </div>
+                            <i class="fas fa-arrow-down flow-arrow"></i>
+                        </div>
+
+                        <div class="flow-item">
+                            <div class="flow-box flow-negative">
+                                <i class="fas fa-chart-line"></i>
+                                <p>Coverage insuficiente<br>Governança frágil</p>
+                            </div>
+                            <i class="fas fa-arrow-down flow-arrow"></i>
+                        </div>
+
+                        <div class="flow-item">
+                            <div class="flow-box flow-end">
+                                <i class="fas fa-times-circle"></i>
+                                <p><strong>Modelo híbrido desalinhado</strong><br>Eficiência deteriorada</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flow-legend">
+                        <p><i class="fas fa-info-circle"></i> Loop de deterioração estrutural: decisões defensivas acumuladas sem correção de eficiência</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: SCORECARD -->
+        <section id="scorecard" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-star"></i> Scorecard de Maturidade</h2>
+                <p>Avaliação ponderada das 12 dimensões sagradas</p>
+            </div>
+
+            <div class="scorecard-summary">
+                <div class="score-main">
+                    <div class="score-circle">
+                        <div class="score-value">1.97</div>
+                        <div class="score-max">/5.0</div>
+                    </div>
+                    <p class="score-status">Status: <strong>CRÍTICO</strong></p>
+                    <p class="score-description">Modelo desalinhado, não time fraco</p>
+                </div>
+
+                <div class="score-breakdown">
+                    <h4>Cálculo Ponderado</h4>
+                    <div class="score-formula">
+                        <p>Soma ponderada: <strong>37,5</strong></p>
+                        <p>Soma dos pesos: <strong>19</strong></p>
+                        <p>Score final: <strong>37,5 ÷ 19 = 1,97</strong></p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tabela de Dimensões -->
+            <div class="scorecard-table-container">
+                <table class="scorecard-table">
+                    <thead>
+                        <tr>
+                            <th>Dimensão</th>
+                            <th>Nota</th>
+                            <th>Peso</th>
+                            <th>Ponderado</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><i class="fas fa-crosshairs"></i> ICP</td>
+                            <td><span class="badge badge-danger">2</span></td>
+                            <td>2x</td>
+                            <td>4</td>
+                            <td>Definido por percepção</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-users"></i> Headcount</td>
+                            <td><span class="badge badge-danger">2</span></td>
+                            <td>2x</td>
+                            <td>4</td>
+                            <td>Sem engenharia validada</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-funnel-dollar"></i> Pipeline</td>
+                            <td><span class="badge badge-critical">1</span></td>
+                            <td>2x</td>
+                            <td>2</td>
+                            <td>Insuficiente para conversão real</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-database"></i> CRM</td>
+                            <td><span class="badge badge-danger">2</span></td>
+                            <td>1.5x</td>
+                            <td>3</td>
+                            <td>Sem governança formal</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-user-friends"></i> Pessoas</td>
+                            <td><span class="badge badge-danger">2</span></td>
+                            <td>2x</td>
+                            <td>4</td>
+                            <td>Heterogêneo</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-money-check-alt"></i> Remuneração</td>
+                            <td><span class="badge badge-critical">1</span></td>
+                            <td>2x</td>
+                            <td>2</td>
+                            <td>Desalinhado com retenção</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-box"></i> Produto</td>
+                            <td><span class="badge badge-warning">3</span></td>
+                            <td>1x</td>
+                            <td>3</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-headset"></i> Pós-venda</td>
+                            <td><span class="badge badge-warning">3</span></td>
+                            <td>1.5x</td>
+                            <td>4.5</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-chess"></i> Concorrência</td>
+                            <td><span class="badge badge-danger">2</span></td>
+                            <td>1x</td>
+                            <td>2</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-chess-queen"></i> Estratégia</td>
+                            <td><span class="badge badge-danger">2</span></td>
+                            <td>2x</td>
+                            <td>4</td>
+                            <td>Reativa</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-rocket"></i> Ramp-up</td>
+                            <td><span class="badge badge-danger">2</span></td>
+                            <td>1.5x</td>
+                            <td>3</td>
+                            <td>—</td>
+                        </tr>
+                        <tr>
+                            <td><i class="fas fa-clipboard-check"></i> Governança</td>
+                            <td><span class="badge badge-critical">1</span></td>
+                            <td>2x</td>
+                            <td>2</td>
+                            <td>Frágil</td>
+                        </tr>
+                    </tbody>
+                    <tfoot>
+                        <tr>
+                            <th>TOTAL</th>
+                            <th>—</th>
+                            <th>19</th>
+                            <th>37.5</th>
+                            <th>Score: 1.97/5</th>
+                        </tr>
+                    </tfoot>
+                </table>
+            </div>
+
+            <!-- Gráfico Radar -->
+            <div class="chart-card">
+                <h3><i class="fas fa-radar"></i> Radar de Maturidade</h3>
+                <div style="height: 400px;">
+                    <canvas id="chartRadar"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: IMPACTO FINANCEIRO -->
+        <section id="financeiro" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-dollar-sign"></i> Impacto Financeiro</h2>
+                <p>Análise de perdas, riscos e oportunidades (Base MRR)</p>
+            </div>
+
+            <!-- Cards Financeiros -->
+            <div class="financial-grid">
+                <div class="financial-card financial-danger">
+                    <div class="financial-icon"><i class="fas fa-exclamation-circle"></i></div>
+                    <div class="financial-content">
+                        <h3>Perda Realizada Anualizada</h3>
+                        <div class="financial-value">R$ 1.680.000</div>
+                        <div class="financial-detail">ARR não capturado</div>
+                        <div class="financial-calc">
+                            <p><strong>Cálculo:</strong></p>
+                            <p>Meta mensal: R$ 500k MRR</p>
+                            <p>Realizado: R$ 360k MRR</p>
+                            <p>Gap: R$ 140k × 12 = <strong>R$ 1.680.000 ARR</strong></p>
+                        </div>
+                        <span class="confidence-badge confidence-high">Confiança: Alta</span>
+                    </div>
+                </div>
+
+                <div class="financial-card financial-warning">
+                    <div class="financial-icon"><i class="fas fa-chart-line"></i></div>
+                    <div class="financial-content">
+                        <h3>Upside por Correção de Conversão</h3>
+                        <div class="financial-value">R$ 1.260.000</div>
+                        <div class="financial-detail">ARR recuperável</div>
+                        <div class="financial-calc">
+                            <p><strong>Cenário:</strong> Retornar de 21% para 28%</p>
+                            <p>Diferença: 7 p.p.</p>
+                            <p>Propostas médias: 200/mês</p>
+                            <p>Ticket: R$ 7.500</p>
+                            <p>Upside mensal: R$ 105k × 12 = <strong>R$ 1.260.000 ARR</strong></p>
+                        </div>
+                        <span class="confidence-badge confidence-medium">Confiança: Média</span>
+                    </div>
+                </div>
+
+                <div class="financial-card financial-info">
+                    <div class="financial-icon"><i class="fas fa-question-circle"></i></div>
+                    <div class="financial-content">
+                        <h3>Receita em Risco</h3>
+                        <div class="financial-value">Não Calculável</div>
+                        <div class="financial-detail">Dados insuficientes</div>
+                        <div class="financial-calc">
+                            <p><strong>Dados necessários:</strong></p>
+                            <ul>
+                                <li>Churn rate (mensal ou anual)</li>
+                                <li>Base MRR total ativo</li>
+                                <li>% clientes fora do ICP</li>
+                            </ul>
+                        </div>
+                        <span class="confidence-badge confidence-none">Sem dados</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Gráfico de Impacto -->
+            <div class="chart-card">
+                <h3><i class="fas fa-chart-bar"></i> Impacto Financeiro Consolidado</h3>
+                <div style="height: 350px;">
+                    <canvas id="chartImpacto"></canvas>
+                </div>
+            </div>
+
+            <!-- Tabela Resumo Financeiro -->
+            <div class="table-container">
+                <h3><i class="fas fa-table"></i> Resumo Financeiro</h3>
+                <table class="data-table">
+                    <thead>
+                        <tr>
+                            <th>Categoria</th>
+                            <th>Valor</th>
+                            <th>Confiança</th>
+                            <th>Base</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><strong>Perda Realizada</strong></td>
+                            <td class="text-danger"><strong>R$ 1.680.000 ARR</strong></td>
+                            <td><span class="badge badge-success">Alta</span></td>
+                            <td>Meta vs Realizado</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Upside Conversão</strong></td>
+                            <td class="text-warning"><strong>R$ 1.260.000 ARR</strong></td>
+                            <td><span class="badge badge-warning">Média</span></td>
+                            <td>Propostas + Ticket</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Receita em Risco</strong></td>
+                            <td class="text-muted">Não calculável</td>
+                            <td><span class="badge badge-secondary">—</span></td>
+                            <td>Faltam dados churn</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <!-- Dados Coletados -->
+            <div class="info-box">
+                <h4><i class="fas fa-database"></i> Dados Coletados</h4>
+                <div class="info-grid">
+                    <div class="info-item">
+                        <span class="info-label">Meta Mensal:</span>
+                        <span class="info-value">R$ 500k novo MRR/mês</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Realizado Médio:</span>
+                        <span class="info-value">R$ 360k novo MRR/mês</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Ticket Médio Atual:</span>
+                        <span class="info-value">R$ 7,5k MRR</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Conversão Proposta→Ganho:</span>
+                        <span class="info-value">21%</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Coverage Gross:</span>
+                        <span class="info-value">1,8x – 2,2x</span>
+                    </div>
+                    <div class="info-item">
+                        <span class="info-label">Coverage Commit:</span>
+                        <span class="info-value">0,7x – 0,9x</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: AÇÕES PRIORITÁRIAS -->
+        <section id="acoes" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-list-check"></i> 10 Ações Prioritárias</h2>
+                <p>Roadmap de correções estruturais e táticas</p>
+            </div>
+
+            <!-- TOP 3 Estruturais -->
+            <div class="actions-top3">
+                <h3><i class="fas fa-trophy"></i> TOP 3 - Ações Estruturais</h3>
+                
+                <div class="action-card action-priority-1">
+                    <div class="action-header">
+                        <span class="action-number">1</span>
+                        <h4>Segmentar Estrutura Formalmente</h4>
+                        <span class="priority-badge priority-critical">Crítica</span>
+                    </div>
+                    <div class="action-content">
+                        <ul class="action-list">
+                            <li><i class="fas fa-check"></i> 3 AEs dedicados mid-market (quota separada)</li>
+                            <li><i class="fas fa-check"></i> 5 AEs dedicados SMB (ticket mínimo definido)</li>
+                            <li><i class="fas fa-check"></i> SDR dividido por ICP</li>
+                            <li><i class="fas fa-check"></i> Meta separada por segmento</li>
+                        </ul>
+                        <div class="action-impact">
+                            <strong>Impacto:</strong> Elimina dispersão, clarifica foco, permite tracking real por perfil
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-card action-priority-2">
+                    <div class="action-header">
+                        <span class="action-number">2</span>
+                        <h4>Reformular Remuneração (Modelo Híbrido Qualidade)</h4>
+                        <span class="priority-badge priority-critical">Crítica</span>
+                    </div>
+                    <div class="action-content">
+                        <div class="remuneration-model">
+                            <h5><i class="fas fa-money-bill-wave"></i> OPÇÃO A — Comissão Condicional (Recomendada CLT Brasil)</h5>
+                            <ul class="action-list">
+                                <li><i class="fas fa-check"></i> <strong>50% no fechamento + 50% após 90 dias de permanência</strong></li>
+                                <li><i class="fas fa-check"></i> Redutor automático se desconto >15%</li>
+                                <li><i class="fas fa-check"></i> Acelerador para ticket >R$ 10k MRR</li>
+                                <li><i class="fas fa-check"></i> Validar jurídico e fazer aditivo formal</li>
+                            </ul>
+                        </div>
+                        <div class="action-impact">
+                            <strong>Impacto:</strong> Alinha incentivos com qualidade e retenção, não apenas volume
+                        </div>
+                    </div>
+                </div>
+
+                <div class="action-card action-priority-3">
+                    <div class="action-header">
+                        <span class="action-number">3</span>
+                        <h4>Implementar Governança por Etapa</h4>
+                        <span class="priority-badge priority-critical">Crítica</span>
+                    </div>
+                    <div class="action-content">
+                        <div class="governance-table-container">
+                            <table class="governance-table">
+                                <thead>
+                                    <tr>
+                                        <th>Etapa</th>
+                                        <th>Critério</th>
+                                        <th>Campo CRM</th>
+                                        <th>Evidência Requerida</th>
+                                        <th>Kill Criteria</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td><strong>Qualificação</strong></td>
+                                        <td>Dor + budget + decisor</td>
+                                        <td>Dor, Budget, Decisor</td>
+                                        <td>Decisor confirmado</td>
+                                        <td>Sem decisor após 2 calls</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Demo</strong></td>
+                                        <td>Demo com decisor</td>
+                                        <td>Data, Next step</td>
+                                        <td>Invite aceito</td>
+                                        <td>Sem decisor = volta</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Proposta</strong></td>
+                                        <td>Enviada + critério decisão</td>
+                                        <td>Critérios, Timeline</td>
+                                        <td>Budget range escrito</td>
+                                        <td>Sem timeline = congela 15 dias</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Negociação</strong></td>
+                                        <td>Objeções claras</td>
+                                        <td>Desconto, Aprovador</td>
+                                        <td>Next step com data</td>
+                                        <td>>15% sem aprovação = escala</td>
+                                    </tr>
+                                    <tr>
+                                        <td><strong>Fechamento</strong></td>
+                                        <td>Contrato enviado</td>
+                                        <td>Status</td>
+                                        <td>Aprovação confirmada</td>
+                                        <td>>10 dias = reclassificar</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+                        <div class="action-impact">
+                            <strong>Impacto:</strong> Elimina pipeline fantasma, melhora forecast, acelera decisão
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Demais 7 Ações -->
+            <div class="actions-remaining">
+                <h3><i class="fas fa-list-ul"></i> Demais 7 Ações</h3>
+                
+                <div class="actions-grid">
+                    <div class="action-item">
+                        <span class="action-num">4</span>
+                        <div class="action-desc">
+                            <h5>Definir Ticket Mínimo para SMB</h5>
+                            <p>Estabelecer piso de R$ 5k MRR para evitar diluição extrema</p>
+                        </div>
+                    </div>
+
+                    <div class="action-item">
+                        <span class="action-num">5</span>
+                        <div class="action-desc">
+                            <h5>Criar Playbook Mid-Market Obrigatório</h5>
+                            <p>Processo estruturado para ciclos longos e multi-stakeholder</p>
+                        </div>
+                    </div>
+
+                    <div class="action-item">
+                        <span class="action-num">6</span>
+                        <div class="action-desc">
+                            <h5>Treinamento de Ancoragem de Valor</h5>
+                            <p>Capacitar AEs para defender ticket sem desconto reativo</p>
+                        </div>
+                    </div>
+
+                    <div class="action-item">
+                        <span class="action-num">7</span>
+                        <div class="action-desc">
+                            <h5>Revisão de Lista Outbound</h5>
+                            <p>Filtrar empresas por ICP validado e fit score</p>
+                        </div>
+                    </div>
+
+                    <div class="action-item">
+                        <span class="action-num">8</span>
+                        <div class="action-desc">
+                            <h5>Kill Policy para Deal Zumbi >60 dias</h5>
+                            <p>Limpar pipeline de oportunidades paradas sem next step</p>
+                        </div>
+                    </div>
+
+                    <div class="action-item">
+                        <span class="action-num">9</span>
+                        <div class="action-desc">
+                            <h5>Meta de Pipeline 4,8x Real</h5>
+                            <p>Ajustar coverage para conversão matemática de 21%</p>
+                        </div>
+                    </div>
+
+                    <div class="action-item">
+                        <span class="action-num">10</span>
+                        <div class="action-desc">
+                            <h5>Revisão Estratégica Trimestral Formal</h5>
+                            <p>Ritual de alinhamento ICP, meta, remuneração e headcount</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Matriz 2x2 -->
+            <div class="matrix-container">
+                <h3><i class="fas fa-th"></i> Matriz 2×2 - Urgência vs Impacto</h3>
+                <div class="matrix-2x2">
+                    <div class="matrix-quadrant quadrant-urgent-high">
+                        <h4><i class="fas fa-fire"></i> Urgente + Alto Impacto</h4>
+                        <ul>
+                            <li>Segmentação formal</li>
+                            <li>Novo modelo de remuneração</li>
+                            <li>Governança CRM</li>
+                            <li>Meta de coverage real (4,8x)</li>
+                        </ul>
+                    </div>
+
+                    <div class="matrix-quadrant quadrant-not-urgent-high">
+                        <h4><i class="fas fa-lightbulb"></i> Não Urgente + Alto Impacto</h4>
+                        <ul>
+                            <li>Revisão estratégica trimestral</li>
+                            <li>Playbook mid-market</li>
+                        </ul>
+                    </div>
+
+                    <div class="matrix-quadrant quadrant-urgent-low">
+                        <h4><i class="fas fa-bolt"></i> Urgente + Baixo Impacto</h4>
+                        <ul>
+                            <li>Kill policy zumbi</li>
+                            <li>Treinamento desconto</li>
+                        </ul>
+                    </div>
+
+                    <div class="matrix-quadrant quadrant-not-urgent-low">
+                        <h4><i class="fas fa-ellipsis-h"></i> Não Urgente + Baixo Impacto</h4>
+                        <ul>
+                            <li>Ajustes finos de inbound</li>
+                            <li>Ritual win/loss aprofundado</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="matrix-legend">
+                    <p><i class="fas fa-info-circle"></i> <strong>Foco:</strong> Quadrante superior esquerdo (Urgente + Alto Impacto) = 4 ações críticas</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: ROADMAP -->
+        <section id="roadmap" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-route"></i> Roadmap 12 Semanas</h2>
+                <p>Cronograma de implementação com gates Go/No-Go</p>
+            </div>
+
+            <div class="roadmap-timeline">
+                <div class="roadmap-item">
+                    <div class="roadmap-weeks">Semanas 1-2</div>
+                    <div class="roadmap-content">
+                        <h4><i class="fas fa-search"></i> Diagnóstico Formal</h4>
+                        <p><strong>Ação:</strong> Definir ICP por dados reais (análise deals ganhos/perdidos)</p>
+                        <ul>
+                            <li>Análise histórica de conversão por perfil</li>
+                            <li>Mapeamento ticket médio por segmento</li>
+                            <li>Identificação de padrões de sucesso</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="roadmap-item roadmap-gate">
+                    <div class="roadmap-weeks">Semanas 3-4</div>
+                    <div class="roadmap-content">
+                        <h4><i class="fas fa-users-cog"></i> Segmentação</h4>
+                        <p><strong>Ação:</strong> Separar AEs e quotas por segmento</p>
+                        <ul>
+                            <li>Definir 3 AEs mid-market + 5 AEs SMB</li>
+                            <li>Criar metas separadas por perfil</li>
+                            <li>Dividir SDR por ICP</li>
+                        </ul>
+                        <div class="gate-decision">
+                            <span class="gate-badge">GO/NO-GO GATE</span>
+                            <p>Decisão: Time aceita segmentação? Quotas ajustadas?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-item">
+                    <div class="roadmap-weeks">Semanas 5-6</div>
+                    <div class="roadmap-content">
+                        <h4><i class="fas fa-money-bill-wave"></i> Remuneração Nova</h4>
+                        <p><strong>Ação:</strong> Simulação + aditivo formal</p>
+                        <ul>
+                            <li>Modelar comissão condicional (50%+50% após 90 dias)</li>
+                            <li>Simular impacto individual por AE</li>
+                            <li>Validar jurídico e implementar</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="roadmap-item roadmap-gate">
+                    <div class="roadmap-weeks">Semanas 7-8</div>
+                    <div class="roadmap-content">
+                        <h4><i class="fas fa-clipboard-check"></i> Governança CRM</h4>
+                        <p><strong>Ação:</strong> Implementar critérios de stage-gate</p>
+                        <ul>
+                            <li>Configurar campos obrigatórios por etapa</li>
+                            <li>Treinar time em kill criteria</li>
+                            <li>Iniciar limpeza de pipeline</li>
+                        </ul>
+                        <div class="gate-decision">
+                            <span class="gate-badge">GO/NO-GO GATE</span>
+                            <p>Decisão: Governança funcionando? Pipeline limpo?</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="roadmap-item">
+                    <div class="roadmap-weeks">Semanas 9-10</div>
+                    <div class="roadmap-content">
+                        <h4><i class="fas fa-graduation-cap"></i> Treinamento Valor</h4>
+                        <p><strong>Ação:</strong> Playbook mid-market e ancoragem</p>
+                        <ul>
+                            <li>Workshop de discovery profundo</li>
+                            <li>Técnicas de ancoragem de valor</li>
+                            <li>Role-play de objeções</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="roadmap-item">
+                    <div class="roadmap-weeks">Semanas 11-12</div>
+                    <div class="roadmap-content">
+                        <h4><i class="fas fa-chart-line"></i> Revisão Coverage</h4>
+                        <p><strong>Ação:</strong> Ajustar meta real para 4,8x</p>
+                        <ul>
+                            <li>Recalcular meta de pipeline por conversão real</li>
+                            <li>Definir SLA de geração por SDR</li>
+                            <li>Implementar tracking semanal</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="roadmap-warning">
+                <i class="fas fa-exclamation-triangle"></i>
+                <div>
+                    <h4>⚠️ Alerta: Semanas 1-4</h4>
+                    <p><strong>Risco:</strong> ALTO - Redução temporária de pipeline reportado durante limpeza e segmentação</p>
+                    <p><strong>Mitigação:</strong> Manter pipeline qualificado em paralelo; comunicar expectativa ao board; ajustar meta temporária se necessário</p>
+                </div>
+            </div>
+
+            <!-- Gráfico de Gantt Visual -->
+            <div class="chart-card">
+                <h3><i class="fas fa-calendar-alt"></i> Visão Timeline</h3>
+                <div style="height: 300px;">
+                    <canvas id="chartRoadmap"></canvas>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: MAPA DE RISCOS -->
+        <section id="riscos" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-exclamation-triangle"></i> Mapa de Riscos</h2>
+                <p>Identificação, probabilidade, impacto e mitigação</p>
+            </div>
+
+            <div class="risk-cards-grid">
+                <div class="risk-card risk-high">
+                    <div class="risk-header">
+                        <div class="risk-icon"><i class="fas fa-user-slash"></i></div>
+                        <h4>Fuga de AE Top</h4>
+                    </div>
+                    <div class="risk-body">
+                        <div class="risk-metrics">
+                            <div class="risk-metric">
+                                <span class="metric-label">Probabilidade</span>
+                                <span class="metric-badge badge-warning">Média</span>
+                            </div>
+                            <div class="risk-metric">
+                                <span class="metric-label">Impacto</span>
+                                <span class="metric-badge badge-danger">Alto</span>
+                            </div>
+                        </div>
+                        <div class="risk-mitigation">
+                            <h5><i class="fas fa-shield-alt"></i> Mitigação</h5>
+                            <p>Implementar acelerador específico para mid-market; reconhecimento diferenciado; plano de carreira claro</p>
+                        </div>
+                        <div class="risk-indicator">
+                            <h5><i class="fas fa-bell"></i> Indicador Alerta Precoce</h5>
+                            <p>2 AEs acima de 120% pedindo revisão de plano</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="risk-card risk-high">
+                    <div class="risk-header">
+                        <div class="risk-icon"><i class="fas fa-chart-line-down"></i></div>
+                        <h4>Queda Brusca Volume SMB</h4>
+                    </div>
+                    <div class="risk-body">
+                        <div class="risk-metrics">
+                            <div class="risk-metric">
+                                <span class="metric-label">Probabilidade</span>
+                                <span class="metric-badge badge-danger">Alta</span>
+                            </div>
+                            <div class="risk-metric">
+                                <span class="metric-label">Impacto</span>
+                                <span class="metric-badge badge-warning">Médio</span>
+                            </div>
+                        </div>
+                        <div class="risk-mitigation">
+                            <h5><i class="fas fa-shield-alt"></i> Mitigação</h5>
+                            <p>Transição gradual de 3 meses; manter incentivo SMB no curto prazo; aumentar geração mid-market em paralelo</p>
+                        </div>
+                        <div class="risk-indicator">
+                            <h5><i class="fas fa-bell"></i> Indicador Alerta Precoce</h5>
+                            <p>Propostas totais <150/mês por 2 meses consecutivos</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="risk-card risk-high">
+                    <div class="risk-header">
+                        <div class="risk-icon"><i class="fas fa-hand-paper"></i></div>
+                        <h4>Resistência Remuneração</h4>
+                    </div>
+                    <div class="risk-body">
+                        <div class="risk-metrics">
+                            <div class="risk-metric">
+                                <span class="metric-label">Probabilidade</span>
+                                <span class="metric-badge badge-warning">Média</span>
+                            </div>
+                            <div class="risk-metric">
+                                <span class="metric-label">Impacto</span>
+                                <span class="metric-badge badge-danger">Alto</span>
+                            </div>
+                        </div>
+                        <div class="risk-mitigation">
+                            <h5><i class="fas fa-shield-alt"></i> Mitigação</h5>
+                            <p>Simulação individual mostrando ganho potencial; período de teste de 90 dias; transparência total no cálculo</p>
+                        </div>
+                        <div class="risk-indicator">
+                            <h5><i class="fas fa-bell"></i> Indicador Alerta Precoce</h5>
+                            <p>Reclamação formal coletiva ou pedido de reunião em grupo</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="risk-card risk-medium">
+                    <div class="risk-header">
+                        <div class="risk-icon"><i class="fas fa-crystal-ball"></i></div>
+                        <h4>Forecast Cair no Curto Prazo</h4>
+                    </div>
+                    <div class="risk-body">
+                        <div class="risk-metrics">
+                            <div class="risk-metric">
+                                <span class="metric-label">Probabilidade</span>
+                                <span class="metric-badge badge-danger">Alta</span>
+                            </div>
+                            <div class="risk-metric">
+                                <span class="metric-label">Impacto</span>
+                                <span class="metric-badge badge-warning">Médio</span>
+                            </div>
+                        </div>
+                        <div class="risk-mitigation">
+                            <h5><i class="fas fa-shield-alt"></i> Mitigação</h5>
+                            <p>Comunicar expectativa ao board; ajustar meta temporária meses 1-2; manter pipeline paralelo durante transição</p>
+                        </div>
+                        <div class="risk-indicator">
+                            <h5><i class="fas fa-bell"></i> Indicador Alerta Precoce</h5>
+                            <p>Coverage cair abaixo de 1,5x por 2 semanas</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Matriz de Risco -->
+            <div class="risk-matrix-container">
+                <h3><i class="fas fa-th"></i> Matriz de Probabilidade vs Impacto</h3>
+                <div class="risk-matrix">
+                    <div class="matrix-axis-y">
+                        <span>Alto</span>
+                        <span>Médio</span>
+                        <span>Baixo</span>
+                    </div>
+                    <div class="matrix-grid">
+                        <div class="matrix-cell cell-medium"></div>
+                        <div class="matrix-cell cell-high">
+                            <span class="risk-dot">Fuga AE Top</span>
+                        </div>
+                        <div class="matrix-cell cell-critical"></div>
+                        
+                        <div class="matrix-cell cell-low"></div>
+                        <div class="matrix-cell cell-medium"></div>
+                        <div class="matrix-cell cell-high">
+                            <span class="risk-dot">Resistência Remun.</span>
+                        </div>
+                        
+                        <div class="matrix-cell cell-low"></div>
+                        <div class="matrix-cell cell-low"></div>
+                        <div class="matrix-cell cell-medium"></div>
+                    </div>
+                    <div class="matrix-axis-x">
+                        <span>Baixo</span>
+                        <span>Médio</span>
+                        <span>Alto</span>
+                    </div>
+                </div>
+                <div class="matrix-labels">
+                    <div class="label-y">PROBABILIDADE</div>
+                    <div class="label-x">IMPACTO</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SEÇÃO: CONCLUSÃO -->
+        <section id="conclusao" class="section">
+            <div class="section-header">
+                <h2><i class="fas fa-flag-checkered"></i> Conclusão Estrutural</h2>
+            </div>
+
+            <div class="conclusion-main">
+                <div class="conclusion-quote">
+                    <i class="fas fa-quote-left"></i>
+                    <h3>Você não precisa vender mais.<br>
+                    Precisa escolher qual modelo quer operar.</h3>
+                    <i class="fas fa-quote-right"></i>
+                </div>
+
+                <div class="conclusion-text">
+                    <p class="lead">Hoje você roda dois modelos ao mesmo tempo — e nenhum plenamente eficiente.</p>
+                    
+                    <div class="conclusion-boxes">
+                        <div class="conclusion-box">
+                            <h4><i class="fas fa-diagnoses"></i> O Problema Real</h4>
+                            <p>Não é falta de esforço. Não é mercado ruim. Não é time fraco.</p>
+                            <p><strong>É desalinhamento estrutural entre estratégia, segmentação, remuneração e governança.</strong></p>
+                        </div>
+
+                        <div class="conclusion-box">
+                            <h4><i class="fas fa-road"></i> O Caminho</h4>
+                            <p>Segmentar formalmente. Alinhar incentivos. Implementar governança rigorosa. Reconstruir previsibilidade.</p>
+                            <p><strong>Não é sobre fazer mais. É sobre fazer diferente.</strong></p>
+                        </div>
+
+                        <div class="conclusion-box">
+                            <h4><i class="fas fa-trophy"></i> O Resultado</h4>
+                            <p>Uma máquina comercial previsível, escalável e sustentável — mid-market ou SMB, mas com clareza, estrutura e eficiência.</p>
+                            <p><strong>A escolha é sua. A estrutura está aqui.</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Call to Action -->
+            <div class="cta-section">
+                <h3><i class="fas fa-rocket"></i> Próximos Passos</h3>
+                <div class="cta-buttons">
+                    <button class="btn btn-primary" onclick="window.print()">
+                        <i class="fas fa-print"></i> Imprimir Relatório
+                    </button>
+                    <button class="btn btn-secondary" onclick="downloadPDF()">
+                        <i class="fas fa-file-pdf"></i> Exportar PDF
+                    </button>
+                    <button class="btn btn-success" onclick="shareReport()">
+                        <i class="fas fa-share-alt"></i> Compartilhar
+                    </button>
+                </div>
+            </div>
+
+            <!-- Rodapé -->
+            <footer class="report-footer">
+                <div class="footer-content">
+                    <div class="footer-left">
+                        <p><strong>Framework por Cleidson Fagundes</strong></p>
+                        <p><i class="fab fa-linkedin"></i> <a href="https://linkedin.com/in/cleidson-fagundes-b3b51ab8" target="_blank">linkedin.com/in/cleidson-fagundes-b3b51ab8</a></p>
+                    </div>
+                    <div class="footer-right">
+                        <p class="footer-tags">
+                            #GestãoComercial #VendasB2B #Liderança #GestãoDeVendas #RecrutamentoExecutivo
+                        </p>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2026 Relatório Executivo - Diagnóstico Comercial. Todos os direitos reservados.</p>
+                </div>
+            </footer>
+        </section>
+
+    </div>
+
+    <script src="js/charts.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>

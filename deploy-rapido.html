@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🚀 Como Colocar Online - Guia Rápido</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            padding: 20px;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        
+        .hero {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            text-align: center;
+            margin-bottom: 30px;
+        }
+        
+        h1 {
+            color: #667eea;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+        
+        .subtitle {
+            color: #666;
+            font-size: 18px;
+            margin-bottom: 30px;
+        }
+        
+        .method-card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            margin-bottom: 20px;
+            transition: transform 0.3s ease;
+        }
+        
+        .method-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.3);
+        }
+        
+        .method-header {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+            margin-bottom: 20px;
+            padding-bottom: 15px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .method-number {
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            font-weight: bold;
+        }
+        
+        .method-title {
+            flex: 1;
+        }
+        
+        .method-title h2 {
+            color: #333;
+            font-size: 24px;
+            margin-bottom: 5px;
+        }
+        
+        .method-badge {
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: bold;
+            text-transform: uppercase;
+        }
+        
+        .badge-recommended {
+            background: #10b981;
+            color: white;
+        }
+        
+        .badge-easy {
+            background: #3b82f6;
+            color: white;
+        }
+        
+        .badge-fast {
+            background: #f59e0b;
+            color: white;
+        }
+        
+        .steps {
+            background: #f9fafb;
+            padding: 20px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+        }
+        
+        .steps h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 18px;
+        }
+        
+        .step {
+            padding: 12px 0;
+            border-bottom: 1px solid #e5e7eb;
+            display: flex;
+            gap: 15px;
+        }
+        
+        .step:last-child {
+            border-bottom: none;
+        }
+        
+        .step-num {
+            background: #667eea;
+            color: white;
+            width: 28px;
+            height: 28px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 14px;
+            flex-shrink: 0;
+        }
+        
+        .step-text {
+            flex: 1;
+            color: #4b5563;
+            line-height: 1.6;
+        }
+        
+        .time-box {
+            background: #ecfdf5;
+            border-left: 4px solid #10b981;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+        }
+        
+        .time-box strong {
+            color: #10b981;
+            font-size: 18px;
+        }
+        
+        .button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px 30px;
+            border: none;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px 5px;
+            transition: all 0.3s ease;
+        }
+        
+        .button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(102, 126, 234, 0.4);
+        }
+        
+        .button-secondary {
+            background: #6b7280;
+        }
+        
+        .footer {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            text-align: center;
+            margin-top: 30px;
+        }
+        
+        .checklist {
+            text-align: left;
+            margin: 20px 0;
+        }
+        
+        .checklist li {
+            padding: 8px 0;
+            color: #4b5563;
+        }
+        
+        .icon {
+            font-size: 40px;
+            margin-bottom: 15px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="hero">
+            <div class="icon">🚀</div>
+            <h1>Como Colocar Online</h1>
+            <p class="subtitle">Guia super rápido para deixar seu relatório acessível na internet</p>
+        </div>
+        
+        <!-- MÉTODO 1 - RECOMENDADO -->
+        <div class="method-card">
+            <div class="method-header">
+                <div class="method-number">1</div>
+                <div class="method-title">
+                    <h2>Usar a Aba "Publish"</h2>
+                    <span class="method-badge badge-recommended">⭐ RECOMENDADO</span>
+                    <span class="method-badge badge-fast">⚡ 30 SEGUNDOS</span>
+                </div>
+            </div>
+            
+            <div class="steps">
+                <h3>📋 Passo a Passo:</h3>
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <div class="step-text">Procure a aba <strong>"Publish"</strong> ou <strong>"Deploy"</strong> no topo desta interface</div>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <div class="step-text">Clique no botão para fazer o deploy</div>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <div class="step-text">Aguarde processar (15-30 segundos)</div>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <div class="step-text">Copie a URL gerada e pronto! 🎉</div>
+                </div>
+            </div>
+            
+            <div class="time-box">
+                <strong>⏱️ Tempo Total: 30 segundos</strong><br>
+                <p style="margin-top: 8px;">Tudo será configurado automaticamente. Você só precisa clicar e aguardar!</p>
+            </div>
+        </div>
+        
+        <!-- MÉTODO 2 - GITHUB PAGES -->
+        <div class="method-card">
+            <div class="method-header">
+                <div class="method-number">2</div>
+                <div class="method-title">
+                    <h2>GitHub Pages (Grátis Forever)</h2>
+                    <span class="method-badge badge-easy">✨ FÁCIL</span>
+                </div>
+            </div>
+            
+            <div class="steps">
+                <h3>📋 Passo a Passo:</h3>
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <div class="step-text">Acesse <a href="https://github.com" target="_blank">github.com</a> e faça login (ou crie conta)</div>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <div class="step-text">Clique no <strong>+</strong> → <strong>"New repository"</strong></div>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <div class="step-text">Nome: <code>relatorio-executivo</code> | Marque: <strong>Public</strong></div>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <div class="step-text">Faça upload de TODOS os arquivos (arraste e solte)</div>
+                </div>
+                <div class="step">
+                    <div class="step-num">5</div>
+                    <div class="step-text">Vá em <strong>Settings</strong> → <strong>Pages</strong></div>
+                </div>
+                <div class="step">
+                    <div class="step-num">6</div>
+                    <div class="step-text">Source: <strong>main</strong> | Folder: <strong>/ (root)</strong> → <strong>Save</strong></div>
+                </div>
+                <div class="step">
+                    <div class="step-num">7</div>
+                    <div class="step-text">Aguarde 2 minutos e acesse: <code>https://seu-usuario.github.io/relatorio-executivo</code></div>
+                </div>
+            </div>
+            
+            <div class="time-box">
+                <strong>⏱️ Tempo Total: 3-5 minutos</strong><br>
+                <p style="margin-top: 8px;">Hospedagem grátis e permanente. URL personalizada incluída!</p>
+            </div>
+        </div>
+        
+        <!-- MÉTODO 3 - NETLIFY -->
+        <div class="method-card">
+            <div class="method-header">
+                <div class="method-number">3</div>
+                <div class="method-title">
+                    <h2>Netlify (Drag & Drop)</h2>
+                    <span class="method-badge badge-fast">⚡ SUPER RÁPIDO</span>
+                </div>
+            </div>
+            
+            <div class="steps">
+                <h3>📋 Passo a Passo:</h3>
+                <div class="step">
+                    <div class="step-num">1</div>
+                    <div class="step-text">Acesse <a href="https://www.netlify.com" target="_blank">netlify.com</a> e crie conta grátis</div>
+                </div>
+                <div class="step">
+                    <div class="step-num">2</div>
+                    <div class="step-text">No dashboard: <strong>"Add new site"</strong> → <strong>"Deploy manually"</strong></div>
+                </div>
+                <div class="step">
+                    <div class="step-num">3</div>
+                    <div class="step-text"><strong>Arraste a pasta do projeto</strong> inteira para a área de upload</div>
+                </div>
+                <div class="step">
+                    <div class="step-num">4</div>
+                    <div class="step-text">Aguarde 30 segundos e pronto! URL gerada automaticamente</div>
+                </div>
+                <div class="step">
+                    <div class="step-num">5</div>
+                    <div class="step-text">(Opcional) Personalize a URL em <strong>"Site settings"</strong></div>
+                </div>
+            </div>
+            
+            <div class="time-box">
+                <strong>⏱️ Tempo Total: 2 minutos</strong><br>
+                <p style="margin-top: 8px;">Método mais rápido depois do Publish. Arraste, solte e está online!</p>
+            </div>
+        </div>
+        
+        <!-- FOOTER -->
+        <div class="footer">
+            <h2 style="color: #667eea; margin-bottom: 20px;">✅ O Que Você Vai Ter</h2>
+            
+            <div class="checklist">
+                <ul style="list-style: none;">
+                    <li>✅ Relatório acessível 24/7 de qualquer lugar</li>
+                    <li>✅ URL para compartilhar com clientes/equipe</li>
+                    <li>✅ Todos os estilos e formatação preservados</li>
+                    <li>✅ Gráficos interativos funcionando perfeitamente</li>
+                    <li>✅ Design responsivo (funciona em celular)</li>
+                    <li>✅ Pronto para impressão em PDF</li>
+                    <li>✅ Totalmente GRÁTIS (todos os métodos)</li>
+                </ul>
+            </div>
+            
+            <div style="margin-top: 30px;">
+                <a href="COMO_COLOCAR_ONLINE.md" class="button">📖 Guia Detalhado Completo</a>
+                <a href="index.html" class="button button-secondary">📊 Ver Relatório</a>
+            </div>
+            
+            <div style="margin-top: 30px; padding-top: 20px; border-top: 2px solid #e5e7eb; color: #6b7280;">
+                <p><strong>💡 Dica Final:</strong></p>
+                <p style="margin-top: 10px;">Use o <strong>MÉTODO 1 (Aba Publish)</strong> - é o mais fácil!<br>
+                Literalmente 2 cliques e seu relatório estará online! 🚀</p>
+            </div>
+            
+            <div style="margin-top: 30px; color: #9ca3af; font-size: 14px;">
+                <p>Framework por <strong>Cleidson Fagundes</strong></p>
+                <p>Desenvolvido com ❤️ usando HTML5, CSS3, JavaScript e Chart.js</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
